@@ -1,17 +1,20 @@
+import { v4 as uuidv4 } from 'uuid';
 import { useState } from "react";
 import './style.css'
 
 export default function TodoList() {
-    let [todos, setTodos] = useState(["Sample Task"]);
+    let [todos, setTodos] = useState([{task: "sample-task", id: uuidv4()}]);
     let [newTodos, setNewTodos] = useState("");
 
     let addNewTask = () => {
-        setTodos([...todos, newTodos])
+        setTodos( (preValue) => {
+            return [...preValue, { task: newTodos, id: uuidv4() }];
+        });
         setNewTodos("")
     };
 
     let updateTodoValue = (event) => {
-        setNewTodos(event.target.value)
+        setNewTodos(event.target.value);
     };
     
     return(
@@ -30,8 +33,10 @@ export default function TodoList() {
             <h3>Your Todo List</h3>
             <ul>
                 {
-                    todos.map((task) => (
-                        <li>{task}</li>
+                    todos.map((todo) => (
+                        <li key={todo.id}>
+                            <span>{todo.task}</span>
+                        </li>
                     ))
                 }
             </ul>
