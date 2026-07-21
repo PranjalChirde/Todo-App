@@ -11,7 +11,7 @@ div {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    width: 350px;
+    width: auto;
 }
 
 
@@ -48,3 +48,4 @@ li {
     margin-top: 8px;
     padding: 8px;
 }
+
