@@ -1,16 +1,64 @@
-# React + Vite
+# ✅ Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean Todo List app built with **React + Vite**.
 
-Currently, two official plugins are available:
+🔗 **Live Demo** → [pranjalchirde.github.io/Todo-App](https://pranjalchirde.github.io/Todo-App/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ Add new tasks
+- ✅ Mark tasks as complete (strikethrough)
+- 🗑️ Delete individual tasks
+- 🔡 Uppercase a single task or all tasks at once
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- CSS (vanilla)
+
+---
+
+## Run Locally
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/PranjalChirde/Todo-App.git
+cd Todo-App
+
+# 2. Install dependencies
+npm install
+
+# 3. Start dev server
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+---
+
+## Deploy to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+---
+
+## Project Structure
+
+```
+src/
+├── App.jsx          # Root component
+├── TodoList.jsx     # Main todo logic & UI
+├── style.css        # Styles
+└── main.jsx         # Entry point
+```
+
+---
+
+Made with ❤️ by [Pranjal Chirde](https://github.com/PranjalChirde)
